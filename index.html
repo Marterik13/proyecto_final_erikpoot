@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hop&amp;Malt - Cervecería Artesanal</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="carrousel2.css">
+  <link rel="stylesheet" href="mobile.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta name="description" content="">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+  <script src="responsiveslides.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+  <script src="carrousel.js" defer></script>
+  <script src="funciones.js" defer></script>
+</head>
+<body id="inicio">
+
+  <header class="encabezado">
+    <div class="barra_superior">
+      <div class="ancho contenido_barra_superior">
+        <p><i class="fa fa-solid fa-location-dot"></i> Av. Paseo de Montejo #412, Mérida, Yucatán</p>
+        <p><i class="fa fa-solid fa-phone"></i> Reserva ahora: (999) 123-4567</p>
+      </div>
+    </div>
+
+    <div class="ancho barra_header">
+      <a href="#inicio" class="logo">
+        <img src="imagenes/logo.png" alt="Logo Hop&Malt">
+      </a>
+
+      <button type="button" class="boton_menu" aria-label="Abrir menú">
+        <i class="fa fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav_menu">
+        <a href="#inicio" class="activo">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#destacados">Destacados</a>
+        <a href="#galeria">Galería</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- slide-->
+    <section class="caja_slider">
+      <ul class="rslides" id="slider4">
+        <li>
+          <img src="imagenes/slide1.jpg" alt="Barra de cerveza artesanal Hop&Malt">
+
+          <div class="texto_slider clipped">
+            <span class="etiqueta_slider">Cerveza Artesanal</span>
+            <h1>La Cerveza a la que <span>Siempre Vuelves</span></h1>
+            <p>Disfruta nuestras 12 líneas de barril elaboradas cada semana con lúpulo y malta selecta.</p>
+            <a href="#contacto" class="btn_dorado">Reservar Mesa</a>
+          </div>
+        </li>
+        <li>
+          <img src="imagenes/slide2.jpg" alt="Hamburguesa gourmet y cerveza fría">
+          <div class="texto_slider clipped2">
+            <span class="etiqueta_slider">Cocina de Pub</span>
+            <h2>Hamburguesas <span>a la Parrilla</span></h2>
+            <p>Cortes jugosos, pan artesanal y el maridaje perfecto con nuestra cerveza ámbar.</p>
+            <a href="#menu" class="btn_dorado">Ver Menú</a>
+          </div>
+        </li>
+        <li>
+          <img src="imagenes/slide3.jpg" alt="Brindis entre amigos en el pub">
+          <div class="texto_slider clipped">
+            <span class="etiqueta_slider">Ambiente &amp; Música</span>
+            <h2>Noches de <span>Música en Vivo</span></h2>
+            <p>El mejor ambiente de pub todos los viernes y sábados con bandas locales invitadas.</p>
+            <a href="#promocion" class="btn_dorado">Ver Promoción</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- pilares-->
+    <section class="faja_ventajas">
+      <div class="ancho margen cuadricula_ventajas">
+        <article class="tarjeta_ventaja wow animate__animated animate__fadeInUp">
+          <div class="icono_ventaja">
+            <i class="fa fa-solid fa-seedling"></i>
+          </div>
+          <h3>Mejores Ingredientes</h3>
+          <p>Lúpulos aromáticos y maltas tostadas seleccionadas para un sabor auténtico.</p>
+        </article>
+
+        <article class="tarjeta_ventaja wow animate__animated animate__fadeInUp" data-wow-delay="0.15s">
+          <div class="icono_ventaja">
+            <i class="fa fa-solid fa-beer-mug-empty"></i>
+          </div>
+          <h3>Proceso Artesanal</h3>
+          <p>Cocción lenta y fermentación cuidada en lotes pequeños directos al barril.</p>
+        </article>
+
+        <article class="tarjeta_ventaja wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+          <div class="icono_ventaja">
+            <i class="fa fa-solid fa-fire"></i>
+          </div>
+          <h3>Cocina a la Leña</h3>
+          <p>Cortes, costillas y pizzas horneadas al momento para el maridaje ideal.</p>
+        </article>
+
+        <article class="tarjeta_ventaja wow animate__animated animate__fadeInUp" data-wow-delay="0.45s">
+          <div class="icono_ventaja">
+            <i class="fa fa-solid fa-award"></i>
+          </div>
+          <h3>Nuestra Historia</h3>
+          <p>Más de 12 años creando un punto de encuentro para los amantes de la buena cerveza.</p>
+        </article>
+      </div>
+    </section>
+
+    <!--video responsivo -->
+    <section id="nosotros" class="bloque_nosotros">
+
+      <div class="ancho margen fila_nosotros">
+        <div class="caja_video wow animate__animated animate__fadeInLeft">
+          <div id="contenedoryoutube">
+            <iframe
+              src="https://www.youtube.com/embed/VIBZmrzhpSI?si=AP-GR1RwhXLzPWoB"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="etiqueta_experiencia">
+            <span class="numero_experiencia">12</span>
+            <div>
+              <strong>Años de Experiencia</strong>
+              <p>Tradición cervecera artesanal en Mérida</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="texto_nosotros wow animate__animated animate__fadeInRight">
+          <p class="subtitulo_seccion">Sobre Nosotros</p>
+          <h2 class="titulo_seccion">Un Lugar para Quienes Conocen la Buena Cerveza</h2>
+          <p>En <strong>Hop&amp;Malt</strong> combinamos la tradición cervecera clásica con una cocina de pub pensada para compartir. Cada pinta servida en nuestra barra nace en lotes pequeños para asegurar frescura y sabor auténtico.</p>
+          <p>Contamos con terraza al aire libre, pantallas para deportes y música acústica cada fin de semana.</p>
+          <ul class="lista_iconos">
+            <li><i class="fa fa-solid fa-beer-mug-empty"></i> Más de 12 estilos de cerveza artesanal de barril</li>
+            <li><i class="fa fa-solid fa-utensils"></i> Cocina abierta hasta la medianoche</li>
+            <li><i class="fa fa-solid fa-music"></i> Música en vivo los viernes y sábados</li>
+          </ul>
+          <div class="pie_nosotros">
+            <div class="firma_maestro">
+              <strong>Carlos Méndez</strong>
+              <span>Maestro Cervecero</span>
+            </div>
+            <a href="#contacto" class="btn_dorado">Reserva Hoy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- especialidades con grid y over -->
+    <section id="menu" class="seccion_menu">
+      <div class="ancho margen">
+        <p class="subtitulo_seccion centrar">Lo Más Pedido</p>
+        <h2 class="titulo_seccion centrar">Especialidades de la Casa</h2>
+
+        <div class="cuadricula_menu">
+          <article class="tarjeta_menu wow animate__animated animate__fadeInUp">
+            <div class="foto_plato">
+              <img src="imagenes/plato1.jpg" alt="Tabla degustación de cervezas IPA">
+              <div class="cortina_hover">
+                <span class="precio_hover">$180 MXN</span>
+                <p>4 vasos degustación con nuestros mejores estilos IPA, Lager, Porter y Ámbar.</p>
+              </div>
+            </div>
+            <div class="info_menu">
+              <div class="encabezado_item_menu">
+                <h3><i class="fa fa-solid fa-beer-mug-empty"></i> Vuelo Cervecero</h3>
+                <span class="precio_menu">$180</span>
+              </div>
+              <p>Degustación de 4 estilos artesanales.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_menu wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+            <div class="foto_plato">
+              <img src="imagenes/plato2.jpg" alt="Costillas BBQ con aros de cebolla">
+              <div class="cortina_hover">
+                <span class="precio_hover">$295 MXN</span>
+                <p>Costillas glaseadas en salsa BBQ de cerveza negra acompañadas de aros crujientes.</p>
+              </div>
+            </div>
+            <div class="info_menu">
+              <div class="encabezado_item_menu">
+                <h3><i class="fa fa-solid fa-drumstick-bite"></i> Costillas Stout BBQ</h3>
+                <span class="precio_menu">$295</span>
+              </div>
+              <p>Cocción lenta con salsa de la casa.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta_menu wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+            <div class="foto_plato">
+              <img src="imagenes/plato3.jpg" alt="Pizza artesanal al horno de piedra">
+              <div class="cortina_hover">
+                <span class="precio_hover">$240 MXN</span>
+                <p>Masa fermentada 48 horas con pepperoni, albahaca fresca y queso mozzarella.</p>
+              </div>
+            </div>
+            <div class="info_menu">
+              <div class="encabezado_item_menu">
+                <h3><i class="fa fa-solid fa-pizza-slice"></i> Pizza Malta &amp; Leña</h3>
+                <span class="precio_menu">$240</span>
+              </div>
+              <p>Horneada al momento en piedra.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="carta_barril wow animate__animated animate__fadeInUp">
+          <div class="item_barril">
+            <div class="linea_barril">
+              <h4>Ámbar Ale Dorada</h4>
+              <span class="precio_barril">$90 MXN</span>
+            </div>
+            <p>5.2% ABV · Notas de caramelo y malta tostada.</p>
+          </div>
+
+          <div class="item_barril">
+            <div class="linea_barril">
+              <h4>IPA Cítrica del Sur</h4>
+              <span class="precio_barril">$95 MXN</span>
+            </div>
+            <p>6.4% ABV · Aromas intensos a toronja y lúpulo fresco.</p>
+          </div>
+
+          <div class="item_barril">
+            <div class="linea_barril">
+              <h4>Stout Imperial de la Casa</h4>
+              <span class="precio_barril">$105 MXN</span>
+            </div>
+            <p>7.1% ABV · Cuerpo cremoso con toques de café y cacao.</p>
+          </div>
+
+          <div class="item_barril">
+            <div class="linea_barril">
+              <h4>Lager Dorada Artesanal</h4>
+              <span class="precio_barril">$85 MXN</span>
+            </div>
+            <p>4.6% ABV · Ligera, refrescante y de final limpio.</p>
+          </div>
+
+          <div class="item_barril">
+            <div class="linea_barril">
+              <h4>Burger Hop&amp;Malt Doble</h4>
+              <span class="precio_barril">$215 MXN</span>
+            </div>
+            <p>Carne madurada, cheddar añejo y papas sazonadas.</p>
+          </div>
+
+          <div class="item_barril">
+            <div class="linea_barril">
+              <h4>Nachos Supremos del Pub</h4>
+              <span class="precio_barril">$175 MXN</span>
+            </div>
+            <p>Totopos artesanales, guacamole fresco y queso fundido.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- paralax y modal-->
+    <section id="promocion" class="seccion_parallax centrar">
+      <div class="contenido_parallax">
+        <p class="subtitulo_seccion">Promoción Semanal</p>
+        <h2>Happy Hour 2x1 en Cervezas</h2>
+        <p>De lunes a jueves de 5:00 p.m. a 8:00 p.m. disfruta el doble de sabor en toda nuestra línea de barril artesanal.</p>
+        <a id="boton_modal" class="btn_dorado">Ver Cupón de Promoción</a>
+      </div>
+    </section>
+
+    <!-- carosel de detacados-->
+    <section id="destacados" class="seccion_destacados">
+      <div class="ancho margen">
+        <p class="subtitulo_seccion centrar">Selección del Maestro Cervecero</p>
+        <h2 class="titulo_seccion centrar">Cervezas y Reseñas Destacadas</h2>
+      </div>
+
+      <section id="carousel" class="ancho">
+        <div class="contenedorbotones">
+          <a id="back-button" aria-label="Anterior">
+            <i class="arrow fa fa-solid fa-chevron-left"></i>
+          </a>
+          <a id="forward-button" aria-label="Siguiente">
+            <i class="arrow fa fa-solid fa-chevron-right"></i>
+          </a>
+        </div>
+
+        <div id="slide-container">
+          <article class="slide">
+            <img class="slide-image" src="imagenes/slide1.jpg" alt="Cerveza Ámbar Ale">
+            <h3>Ámbar Ale Dorada</h3>
+            <p>Notas suaves de caramelo y malta tostada con amargor equilibrado.</p>
+            <a href="#contacto" class="btn_dorado">Probar</a>
+          </article>
+
+          <article class="slide">
+            <img class="slide-image" src="imagenes/slide2.jpg" alt="Combo Burger Hop&Malt">
+            <h3>Burger Hop&amp;Malt</h3>
+            <p>Doble carne madurada, queso cheddar y papas sazonadas de la casa.</p>
+            <a href="#contacto" class="btn_dorado">Ordenar</a>
+          </article>
+
+          <article class="slide">
+            <img class="slide-image" src="imagenes/galeria1.jpg" alt="IPA Cítrica">
+            <h3>IPA Cítrica del Sur</h3>
+            <p>Aromas intensos a toronja y maracuyá con final refrescante.</p>
+            <a href="#contacto" class="btn_dorado">Probar</a>
+          </article>
+
+          <article class="slide">
+            <img class="slide-image" src="imagenes/galeria2.jpg" alt="Alitas Picantes">
+            <h3>Alitas Crujientes</h3>
+            <p>Bañadas en salsa búfalo artesanal con aderezo ranch casero.</p>
+            <a href="#contacto" class="btn_dorado">Ordenar</a>
+          </article>
+
+          <article class="slide">
+            <img class="slide-image" src="imagenes/galeria3.jpg" alt="Reseña de cliente">
+            <h3>Reseña: Sofía M.</h3>
+            <p>“Excelente música en vivo, el servicio es súper atento y la IPA está increíble.”</p>
+            <a href="#contacto" class="btn_dorado">Visitar</a>
+          </article>
+
+          <article class="slide">
+            <img class="slide-image" src="imagenes/galeria4.jpg" alt="Nachos del pub">
+            <h3>Nachos Supremos</h3>
+            <p>Ideales para compartir al centro con guacamole fresco y queso fundido.</p>
+            <a href="#contacto" class="btn_dorado">Ordenar</a>
+          </article>
+        </div>
+
+      </section>
+    </section>
+
+    <!--galeria -->
+    <section id="galeria" class="seccion_galeria">
+      <div class="ancho margen">
+        <p class="subtitulo_seccion centrar">Vive la Experiencia</p>
+        <h2 class="titulo_seccion centrar">Galería del Pub</h2>
+
+        <div class="galeriafotos">
+          <a href="imagenes/galeria1.jpg" data-src="imagenes/galeria1.jpg" class="enlacefoto" data-fancybox="galeria" data-caption="Cerveza recién servida del barril">
+            <figure class="cajafoto">
+              <img src="imagenes/galeria1.jpg" alt="Sirviendo cerveza artesanal" class="fotoimagen">
+            </figure>
+          </a>
+
+          <a href="imagenes/galeria2.jpg" data-src="imagenes/galeria2.jpg" class="enlacefoto" data-fancybox="galeria" data-caption="Alitas búfalo crujientes">
+            <figure class="cajafoto">
+              <img src="imagenes/galeria2.jpg" alt="Alitas crujientes del pub" class="fotoimagen">
+            </figure>
+          </a>
+
+          <a href="imagenes/galeria3.jpg" data-src="imagenes/galeria3.jpg" class="enlacefoto" data-fancybox="galeria" data-caption="Escenario acústico de viernes">
+            <figure class="cajafoto">
+              <img src="imagenes/galeria3.jpg" alt="Música acústica en vivo" class="fotoimagen">
+            </figure>
+          </a>
+
+          <a href="imagenes/galeria4.jpg" data-src="imagenes/galeria4.jpg" class="enlacefoto" data-fancybox="galeria" data-caption="Nachos supremos y pintas frías">
+            <figure class="cajafoto">
+              <img src="imagenes/galeria4.jpg" alt="Nachos con queso y guacamole" class="fotoimagen">
+            </figure>
+          </a>
+
+          <a href="imagenes/plato1.jpg" data-src="imagenes/plato1.jpg" class="enlacefoto" data-fancybox="galeria" data-caption="Tabla de degustación artesanal">
+            <figure class="cajafoto">
+              <img src="imagenes/plato1.jpg" alt="Vuelo de cervezas artesanales" class="fotoimagen">
+            </figure>
+          </a>
+
+          <a href="imagenes/banner.png" data-src="imagenes/banner.png" class="enlacefoto" data-fancybox="galeria" data-caption="Reuniones con amigos en Hop&Malt">
+            <figure class="cajafoto">
+              <img src="imagenes/banner.png" alt="Amigos brindando en el pub" class="fotoimagen">
+            </figure>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- acordeon-->
+    <section id="preguntas" class="seccion_acordeon">
+      <div class="ancho margen">
+        <p class="subtitulo_seccion centrar">Información Útil</p>
+        <h2 class="titulo_seccion centrar">Preguntas Frecuentes</h2>
+
+        <div class="contenedor_acordeon">
+          <div class="acordeon_titulo">
+            <h3><i class="icono_pregunta fa fa-solid fa-clock"></i> ¿Cuáles son los horarios de apertura?</h3>
+            <i class="icono fa fa-solid fa-circle-chevron-down"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>Abrimos de lunes a jueves de 4:00 p.m. a 12:00 a.m., y viernes a domingo de 2:00 p.m. a 2:00 a.m.</p>
+          </article>
+
+          <div class="acordeon_titulo">
+            <h3><i class="icono_pregunta fa fa-solid fa-users"></i> ¿Necesito reservación para grupos grandes?</h3>
+            <i class="icono fa fa-solid fa-circle-chevron-down"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>Recomendamos reservar con al menos un día de anticipación para grupos de 6 o más personas usando nuestro formulario.</p>
+          </article>
+
+          <div class="acordeon_titulo">
+            <h3><i class="icono_pregunta fa fa-solid fa-beer-mug-empty"></i> ¿Tienen opciones sin alcohol o vegetarianas?</h3>
+            <i class="icono fa fa-solid fa-circle-chevron-down"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>Sí, contamos con cerveza 0.0% artesanal, limonadas de la casa y pizzas o hamburguesas vegetarianas.</p>
+          </article>
+
+          <div class="acordeon_titulo">
+            <h3><i class="icono_pregunta fa fa-solid fa-music"></i> ¿Qué días hay música en vivo?</h3>
+            <i class="icono fa fa-solid fa-circle-chevron-down"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>Todos los viernes y sábados a partir de las 9:00 p.m. sin costo de cover.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- formulario -->
+    <section id="contacto" class="seccion_contacto">
+      <div class="ancho margen">
+        <p class="subtitulo_seccion centrar">Escríbenos</p>
+        <h2 class="titulo_seccion centrar">Reserva Tu Mesa</h2>
+
+        <div class="fila_contacto">
+          <div class="datos_contacto">
+            <h3>Visítanos en Mérida</h3>
+            <p><i class="fa fa-solid fa-location-dot"></i> Av. Paseo de Montejo #412, Mérida, Yucatán</p>
+            <p><i class="fa fa-solid fa-phone"></i>(999) 123-4567</p>
+            <p><i class="fa fa-solid fa-envelope"></i> reservas@hopandmalt.mx</p>
+            <p><i class="fa fa-solid fa-clock"></i> Lun - Dom: 4:00 p.m. - 2:00 a.m.</p>
+          </div>
+
+          <form id="formulario_contacto" class="formulario_pub" novalidate>
+            <div class="campo_grupo">
+              <label for="campo_nombre">Nombre completo</label>
+              <input type="text" id="campo_nombre" placeholder="Ej. Erik Martín">
+            </div>
+
+            <div class="campo_grupo">
+              <label for="campo_correo">Correo electrónico</label>
+              <input type="email" id="campo_correo" placeholder="correo@ejemplo.com">
+            </div>
+
+            <div class="campo_grupo">
+              <label for="campo_telefono">Teléfono</label>
+              <input type="tel" id="campo_telefono" placeholder="999 000 0000">
+            </div>
+
+            <div class="campo_grupo">
+              <label for="campo_mensaje">Mensaje o fecha de reservación</label>
+              <textarea id="campo_mensaje" rows="3" placeholder="Mesa para 4 personas el viernes a las 8:00 p.m."></textarea>
+            </div>
+
+            <p id="mensaje_formulario"></p>
+            <button type="submit" class="btn_dorado">Enviar Reserva</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--modal abierto -->
+  <div id="fondo_promo" class="modal-fondo">
+    <div id="modal" class="modal-caja">
+      <span id="cerrarmodal" class="modal-cerrar">&times;</span>
+      <h3>Promoción Happy Hour 2x1</h3>
+      <p>Muestra este cupón al mesero de lunes a jueves antes de las 8:00 p.m. y recibe 2x1 en pintas artesanales.</p>
+      <img src="imagenes/plato1.jpg" alt="Promoción 2x1 en cervezas">
+      <a href="#contacto" class="btn_dorado btn_cerrar_y_reservar">Reservar Ahora</a>
+    </div>
+  </div>
+
+  <!--subir -->
+  <a href="#inicio" class="btn_arriba" aria-label="Subir al inicio">
+    <i class="fa fa-solid fa-chevron-up"></i>
+  </a>
+
+  <!-- footer-->
+  <footer class="pie_web">
+    <div class="ancho contenido_pie">
+      <div class="marca_pie">
+        <img src="imagenes/logo.png" alt="Hop&Malt">
+        <p>&copy; 2026 Hop&amp;Malt Cervecería Artesanal. Todos los derechos reservados.</p>
+      </div>
+
+      <div class="redes_pie">
+        <a href="#inicio" aria-label="Facebook"><i class="fa fa-brands fa-facebook"></i></a>
+        <a href="#inicio" aria-label="Instagram"><i class="fa fa-brands fa-instagram"></i></a>
+        <a href="#inicio" aria-label="YouTube"><i class="fa fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- iniciacion de js -->
+  <script>
+    $(function () {
+      $("#slider4").responsiveSlides({
+        auto: false,
+        pager: false,
+        nav: true,
+        speed: 500,
+        namespace: "callbacks",
+        prevText: "",
+        nextText: ""
+      });
+
+      $('[data-fancybox="galeria"]').fancybox({});
+    });
+
+    new WOW().init();
+  </script>
+</body>
+</html>

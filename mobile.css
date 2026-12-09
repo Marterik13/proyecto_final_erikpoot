@@ -1,0 +1,174 @@
+@media screen and (max-width: 768px) {
+  body {
+    overflow-x: clip;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  main,
+  section,
+  header,
+  footer,
+  .ancho {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .margen {
+    padding: 16px;
+  }
+
+  .titulo_seccion {
+    font-size: 26px;
+  }
+
+  .barra_superior {
+    display: none;
+  }
+
+  /* encabezado y sanwifh*/
+  .barra_header {
+    flex-wrap: wrap;
+  }
+
+  .boton_menu {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+  }
+
+  .nav_menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin-top: 12px;
+    background-color: var(--color_oscuro);
+    border-top: 1px solid rgba(196, 136, 82, 0.25);
+    border-bottom: 2px solid var(--color_principal);
+  }
+
+  .nav_menu a {
+    display: block;
+    padding: 12px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .nav_menu a:hover,
+  .nav_menu a.activo {
+    border-bottom: 1px solid rgba(196, 136, 82, 0.4);
+  }
+
+  /* filas flex y grid a ancho completo */
+  .fila_nosotros,
+  .fila_contacto {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .caja_video,
+  .texto_nosotros,
+  .datos_contacto,
+  .formulario_pub {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* slider  */
+  .rslides img {
+    height: 360px;
+  }
+
+  .texto_slider {
+    width: 90%;
+    padding: 20px 16px 36px;
+  }
+
+  .etiqueta_slider {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .texto_slider h1,
+  .texto_slider h2 {
+    font-size: 24px;
+  }
+
+  .texto_slider p {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .callbacks_nav {
+    width: 36px;
+    height: 36px;
+  }
+
+  .callbacks_nav.prev {
+    left: 8px;
+  }
+
+  .callbacks_nav.next {
+    right: 8px;
+  }
+
+  .callbacks_nav.prev::before,
+  .callbacks_nav.next::before {
+    font-size: 14px;
+  }
+
+  /* ventajas, menú y barril a 1 columna */
+  .cuadricula_ventajas,
+  .cuadricula_menu,
+  .carta_barril {
+    grid-template-columns: 1fr;
+  }
+
+  .pie_nosotros {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .carta_barril {
+    padding: 18px;
+  }
+
+  /* galería a 2 columnas */
+  .galeriafotos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  /* banner sin fixed  */
+  .seccion_parallax {
+    background-attachment: scroll;
+    padding: 60px 16px;
+  }
+
+  .contenido_parallax h2 {
+    font-size: 28px;
+  }
+
+  /* carrusel a 1 tarjeta */
+  #carousel {
+    padding: 10px 16px;
+  }
+
+  #carousel .slide {
+    min-width: 100%;
+  }
+
+  /* botón subir y pie de página */
+  .btn_arriba {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .contenido_pie,
+  .marca_pie {
+    flex-direction: column;
+    text-align: center;
+  }
+}
